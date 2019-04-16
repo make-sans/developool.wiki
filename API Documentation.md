@@ -1,7 +1,7 @@
 # Accounts, registration and authentication
 
 ## GET /api/accounts
-Rreturns all accounts saved on the system. 
+Returns all accounts saved on the system. 
 #### Request headers
 |Key|Value|Description|
 |---|-----|-----------|
@@ -20,6 +20,7 @@ Tries to register an account on the system.
 None required.
 #### Request body
 Type: `application/json`
+
 Fields:
 
 |Name|Type|Description|
@@ -63,6 +64,7 @@ Authenticates the account and sends back a JWT token for further use. Tokens exp
 None required.
 #### Request body
 Type: `application/json`
+
 Fields:
 
 |Name|Type|Description|
@@ -108,6 +110,7 @@ Creates a new project and the user making the request is going to be the owner o
 |`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
 #### Request body
 Type: `application/json`
+
 Fields:
 
 |Name|Type|Description|
