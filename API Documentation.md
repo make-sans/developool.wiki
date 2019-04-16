@@ -1,26 +1,27 @@
 # Accounts, registration and authentication
 
-### GET /api/accounts
+## GET /api/accounts
 Rreturns all accounts saved on the system. 
 #### Request headers
 |Key|Value|Description|
 |---|-----|-----------|
-|`Authorization`|`Token for an admin account`|An authorization JWT token for an account that's considered an admin account.|
+|`Authorization`|`ADMIN TOKEN`|An authorization JWT token for an account that's considered an admin account.|
 #### Request body
-No request body required and none will be read.
+No request body required.
 #### Responses
 |HTTP Status code|Description|
 |----------------|-----------|
 |200|Returns all accounts saved in the database.|
 |401|Not authenticated.|
 
-### POST /api/register
+## POST /api/register
 Tries to register an account on the system.
 #### Request headers
 None required.
 #### Request body
 Type: `application/json`
 Fields:
+
 |Name|Type|Description|
 |----|----|-----------|
 |username|string|The username of the new account.|
@@ -44,7 +45,7 @@ Example:
 |400|One or more of the required fields is missing or incorrectly formatted.|
 |409|The provided email is already in use by another account.|
 
-### GET /api/confirm/{token}
+## GET /api/confirm/{token}
 Verifies an account that's bound to a `token`
 #### Request headers
 None required.
@@ -56,13 +57,14 @@ None required.
 |200|Account has been verified successfuly. User can now login.|
 |400|Either the `token` provided doesn't exist or the account bound to `token` has already been verified.
 
-### POST /api/auth
+## POST /api/auth
 Authenticates the account and sends back a JWT token for further use. Tokens expire in 1 hour.
 #### Request headers
 None required.
 #### Request body
 Type: `application/json`
 Fields:
+
 |Name|Type|Description|
 |----|----|-----------|
 |email|string|The email of an existing account.|
@@ -82,7 +84,7 @@ Example:
 |400|One or more of the required fields is missing or incorrectly formatted.|
 |401|Email or password is incorrect.|
 
-### GET /api/auth/user
+## GET /api/auth/user
 Checks the token sent with the request and returns the account info **EXCEPT** the password or the password hash.
 #### Request headers
 |Key|Value|Description|
@@ -98,15 +100,16 @@ None required.
 
 # Projects
 
-### POST /api/project
+## POST /api/project
 Creates a new project and the user making the request is going to be the owner of the project.
 #### Request headers
 |Key|Value|Description|
 |---|-----|-----------|
-|`Authorization`|`Account token`|An authorization JWT token for an account that's registered on the system.|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
 #### Request body
 Type: `application/json`
 Fields:
+
 |Name|Type|Description|
 |----|----|-----------|
 |title|string|The title of the project. Must be unique.|
