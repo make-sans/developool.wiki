@@ -101,7 +101,7 @@ None required.
 |401|Not authenticated|
 
 ## GET /api/accounts/projects
-Gets all authorized users created projects.
+Gets all projects created by the authorized user.
 #### Request headers
 |Key|Value|Description|
 |---|-----|-----------|
