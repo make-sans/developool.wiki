@@ -209,3 +209,14 @@ None required.
 |200|Project deleted from system. Project info returned with response body.|
 |401|Not authenticated.|
 |404|Project couldn't be found in the system.|
+
+## GET /api/project
+Gets all projects saved on the system.
+#### Request headers
+None required.
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Projects sent with response body. If no projects are found, an empty array is returned.|

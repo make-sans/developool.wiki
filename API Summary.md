@@ -9,3 +9,4 @@
 |GET /api/project/{id}|Get's a project with `id` that's saved on the system.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#get-apiprojectid)|
 |PUT /api/project/{id}|Updates a project given it's `id`. Only the owner of the project is able to make such requests.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#put-apiprojectid)|
 |DELETE /api/project/{id}|Deletes a project with a given `id`. Only the owner of the project can make such requests.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#delete-apiprojectid)|
+|GET /api/project|Gets all projects saved on the system.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#get-apiproject)|
