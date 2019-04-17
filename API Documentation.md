@@ -190,7 +190,7 @@ Example:
 #### Responses
 |HTTP Status code|Description|
 |----------------|-----------|
-|200|Prject updated and new project information sent with response body.|
+|200|Project updated and new project information sent with response body.|
 |400|One or more of the fields is not sent under the correct formatting.|
 |401|Not authenticated.|
 |404|Project couldn't be found in the system.|
