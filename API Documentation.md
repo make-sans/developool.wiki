@@ -180,7 +180,7 @@ Example:
 ```json
 {
   "title": "My new awesome project",
-  "publicDescription": "A small project just for fun."|400|One or more of the fields is not sent under the correct formatting.|,
+  "publicDescription": "A small project just for fun.",
   "privateDescription": "Actually it's an awesome project, but don't let the others know",
   "interests": ["gaming", "design", "graphics"],
   "skills": ["c++", "unity", "unreal engine"],
