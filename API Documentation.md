@@ -139,3 +139,73 @@ Example:
 |200|The project was created successfuly|
 |400|One or more of the fields are incorrectly formatted.|
 |409|A project with the same title already exists under this account's ownership.|
+
+## GET /api/project/{id}
+Get's a project with `id` that's saved on the system.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Project found and returned in response body.|
+|404|Project couldn't be found in the system.|
+
+## PUT /api/project/{id}
+Updates a project given it's `id`. Only the owner of the project is able to make such requests.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+Send only the fields that are to be changed on the project.
+
+Type: `application/json`
+
+Fields:
+
+|Name|Type|Description|
+|----|----|-----------|
+|[title]|string|The title of the project. Must be unique.|
+|[publicDescription]|string|The description that everyone is going to see for the project.|
+|[privateDescription]|string|A description only for those who work on the project.|
+|[interests]|array|An array of the interests this project is covering.|
+|[skills]|array|An array of the skills this project requires/is going to teach|
+|[private]|boolean|If this project is going to be private or not.|
+
+Example:
+```json
+{
+  "title": "My new awesome project",
+  "publicDescription": "A small project just for fun."|400|One or more of the fields is not sent under the correct formatting.|,
+  "privateDescription": "Actually it's an awesome project, but don't let the others know",
+  "interests": ["gaming", "design", "graphics"],
+  "skills": ["c++", "unity", "unreal engine"],
+  "private": true
+}
+```
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Prject updated and new project information sent with response body.|
+|400|One or more of the fields is not sent under the correct formatting.|
+|401|Not authenticated.|
+|404|Project couldn't be found in the system.|
+
+## DELETE /api/project/{id}
+Deletes a project with a given `id`. Only the owner of the project can make such requests.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Project deleted from system. Project info returned with response body.|
+|401|Not authenticated.|
+|404|Project couldn't be found in the system.|
