@@ -5,11 +5,11 @@
 
 
 ## Structure
-Config is located in `client/babel.config.js`.
+Config is located in `client/src/babel.config.js`.
 
-Tests are located in the `client/__tests__/` folder.
+Tests are located in the `client/src/__tests__/` folder.
 
 ### Folder structure and naming
-Each test will go under the folder of it's type. E.g. components will be at `client/__tests__/components/`
+Each test will go under the folder of it's type. E.g. components will be at `client/src/__tests__/components/`
 
 Tests are named by what's being tested + .test . E.g. **Navbar.js** component test will be named **Navbar.test.js**

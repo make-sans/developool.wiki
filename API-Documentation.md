@@ -100,6 +100,20 @@ None required.
 |200|Returns a JSON object with account information **EXCEPT** the password or password hash.
 |401|Not authenticated|
 
+## GET /api/accounts/projects
+Gets all projects created by the authorized user.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`Account token`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|User owned projects sent with response body. If no projects are found, an empty array is returned.|
+|401|Not authenticated.|
+
 # Projects
 
 ## POST /api/project
