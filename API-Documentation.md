@@ -250,3 +250,19 @@ None required.
 |400|This response is sent when the owner of the project tries to join the project as a member. That's not allowed.|
 |403|The permissions of the project don't allow the user to join it.|
 |409|The account is already a member of the project.|
+
+## POST /api/project/leave/{projectID}
+The member that's already been authenticated leaves a project with `projectID`.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Operation finished successfuly.|
+|400|If the owner of the project is making the request, the server will deny it. There must always be an owner in the project. Transfer ownership first.|
+|403|The authenticated account isn't a member of the project with `projectID`|
+|404|A project with `projectID` wasn't found.|

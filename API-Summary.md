@@ -10,5 +10,6 @@
 |PUT /api/project/{id}|Updates a project given it's `id`. Only the owner of the project is able to make such requests.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#put-apiprojectid)|
 |DELETE /api/project/{id}|Deletes a project with a given `id`. Only the owner of the project can make such requests.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#delete-apiprojectid)|
 |GET /api/project|Gets all projects saved on the system.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#get-apiproject)|
-|POST /api/project/join/{projectID}|Adds a member to a project with `projectID`.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#post-apiprojectjoinprojectid)|
 |GET /api/accounts/projects|Gets all projects created by the token sent authorized user.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#get-apiaccountsprojects)|
+|POST /api/project/join/{projectID}|Adds a member to a project with `projectID`.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#post-apiprojectjoinprojectid)|
+|POST /api/project/leave/{projectID}|The member that's already been authenticated leaves a project with `projectID`.|[link](https://github.com/make-sans/4-sem-project/wiki/API-Documentation#post-apiprojectleaveprojectid)|
