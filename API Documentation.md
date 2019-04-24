@@ -220,3 +220,19 @@ None required.
 |HTTP Status code|Description|
 |----------------|-----------|
 |200|Projects sent with response body. If no projects are found, an empty array is returned.|
+
+## POST /api/project/join/{projectID}
+Adds a member to a project with `projectID`. The member that's to be added is the one that's making the request as long as they pass through authentication with their JWT token.
+#### Request headers
+|Key|Value|Description|
+|---|-----|-----------|
+|`Authorization`|`TOKEN`|An authorization JWT token for an account that's registered on the system.|
+#### Request body
+None required.
+#### Responses
+|HTTP Status code|Description|
+|----------------|-----------|
+|200|Account has been added to the project.|
+|400|This response is sent when the owner of the project tries to join the project as a member. That's not allowed.|
+|403|The permissions of the project don't allow the user to join it.|
+|409|The account is already a member of the project.|
