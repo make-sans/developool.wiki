@@ -177,6 +177,7 @@ Returns all projects saved, filters may be applied to this query.
 No headers required.
 #### Request parameters
 Parameters sent with the url query itself.
+
 |Name|Type|Description|
 |----|----|-----------|
 |[title]|string|The title of the project the user is trying to find. This can be a part of a title. It is case sensitive.|
@@ -184,6 +185,7 @@ Parameters sent with the url query itself.
 |[private]|boolean|If the project to find should be private or not. NOTE: The private parameter will alwasy take over the public parameter if both are present.|
 |[skills]|array|The skills that are required for the projects to have.|
 |[interests]|array|The interests that are required for the projects to have.|
+
 #### Responses
 |HTTP Status code|Description|
 |----------------|-----------|
